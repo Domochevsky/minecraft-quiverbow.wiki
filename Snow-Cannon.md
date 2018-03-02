@@ -1,7 +1,7 @@
 Speaking of soft materials, shoveling snow the other day gave me an idea: Why not compress and shoot snow?
 The result is capable of **scattering compressed snowballs** in the desired direction, **freezing** whatever it hits.
 
-https://wildwestscifi.net/wp-content/uploads/2013/09/SnowCannon.png
+![](https://wildwestscifi.net/wp-content/uploads/2013/09/SnowCannon.png)
 
 _Compacted and deliciously cold delivered._
 
