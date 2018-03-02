@@ -3,7 +3,10 @@ The result of this thought is a half automated crossbow that can hold an arrow b
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/AutoCrossbow1.png)
 
-We’re using the second rail of the Double Crossbow for an arrow feeder instead.
+_We’re using the second rail of the Double Crossbow for an arrow feeder instead._
+
+
+
 
 The feeder can be loaded with one arrow bundle (worth 8 bolts), which, when cocked, pushes a bolt onto the firing rail, ready for launch.
 The damage per bolt is lower, but the firing rate should drastically increase with this.
