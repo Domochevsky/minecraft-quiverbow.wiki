@@ -1,7 +1,7 @@
-The research team recently returned with more materials from the nether, among them quartz crystals.
-Messing around with them for a bit gave me a idea for how to improve the Ender Rifle’s scope.
+The research team recently returned with more materials from the nether, among them **quartz crystals**.
+Messing around with them for a bit gave me a idea for how to **improve the Ender Rifle’s scope**.
 In the same vein I did some experiments with silk-touched blocks, like ice.
-Merging ice with iron projectiles causes the target to experience frost shock (Slowness and Nausea) in addition to regular damage.
+Merging ice with iron projectiles causes the target to experience **frost shock (Slowness and Nausea)** in addition to regular damage.
 Here’s the complete package: 
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/FrostLancer2.png)
