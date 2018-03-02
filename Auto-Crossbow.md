@@ -8,5 +8,10 @@ _We’re using the second rail of the Double Crossbow for an arrow feeder instea
 
 
 
+
+
+
+
+
 The feeder can be loaded with one arrow bundle (worth 8 bolts), which, when cocked, pushes a bolt onto the firing rail, ready for launch.
 The damage per bolt is lower, but the firing rate should drastically increase with this.
