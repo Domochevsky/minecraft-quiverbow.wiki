@@ -4,14 +4,25 @@ So why not take a bit of leather and sew something together?
 
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.01.561.png)
-Like a regular bow, except with leather inbetween the gaps.
+_Like a regular bow, except with leather inbetween the gaps._
+
+
+
 
 This quivered bow behaves like a regular bow, except it can hold 4 stacks worth of arrows without taking up any additional space.
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.02.181.png)
-8 arrows, tied together with a bit of string.
+_8 arrows, tied together with a bit of string._
+
+
+
+
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.02.571.png)
-Do it 4 times to fully load the quiver. 256 arrows = 4 stacks.
+_Do it 4 times to fully load the quiver. 256 arrows = 4 stacks._
+
+
+
+
 
 Advancements in technology have led to the ability to reload the quiver either with up to 8 arrow bundles at a time.
