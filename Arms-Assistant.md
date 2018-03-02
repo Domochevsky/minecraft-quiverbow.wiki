@@ -49,7 +49,7 @@ The handler can write “FOLLOW” or “STAY” into a written book and hand th
 Especially the latter should be good for compensating recoil.
 Without any specific instructions it just seems to wander around at random without any particular goal.
 
-https://wildwestscifi.net/wp-content/uploads/2013/09/AA_StorageU.png
+![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_StorageU.png)
 
 Thirdly, I added a storage upgrade to their design, letting them carry **twice** the amount of items.
 The high ammunition consumption of the next upgrade has kinda made this necessary.
