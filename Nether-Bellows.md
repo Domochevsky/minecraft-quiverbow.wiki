@@ -8,3 +8,5 @@ _Ignore the tormented whispers._
 
 Advancements in ammunition research mean that reloading is now done via large netherrack magazines (filled with netherrack),
 instead of feeding netherrack directly into the weapon.
+
+![](https://wildwestscifi.net/wp-content/uploads/2013/09/LargeNetherrackMagazine_Recipe.png)
