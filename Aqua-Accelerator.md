@@ -1,7 +1,7 @@
 Y’know, messing around with mortars got me thinking. We can lob heavy objects around to deal damage, yes, but what about lobbing things around to create paths?
 Check this out: 
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AquaAccelerator1.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AquaAccelerator.png)
 
 _Made with a hopper as a barrel extension._
 
