@@ -1,3 +1,5 @@
+laying around with obsidian and the previous Powder Knuckle model has lead to **a more mining focused application** of the same item. 
+
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/PowderKnuckle_Modified.png)
 
 _A obsidian cap, molten into place with iron gives the charges shape._
