@@ -1,3 +1,6 @@
+Over the course of the past couple weeks I researched ways to improve the Obsidian Spear Rifle in a way that doesn’t involve eating your soul every time you fire it. Specifically I was looking for methods to reduce the cool-down, but my attempts with silk-touched ice were unsuccessful.
+In the end I went with a reduction route, making the rifle **smaller and faster** instead. 
+
 ![]( https://wildwestscifi.net/wp-content/uploads/2013/09/OSP1.png)
 
 _Build without a piston._
