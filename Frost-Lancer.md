@@ -5,6 +5,7 @@ Merging ice with iron projectiles causes the target to experience frost shock (S
 Here’s the complete package: 
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/FrostLancer2.png)
+
 _An upgrade to the Ender Rifle._
 
 The Frost Lancer is the big brother of the Ender Rifle. It’s heavier, stronger and unfortunately slower.
