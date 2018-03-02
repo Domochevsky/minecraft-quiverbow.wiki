@@ -1,4 +1,4 @@
-Good news! Through idle musings on how to improve existing weapons I have come up with a way to make the auto-crossbow fully automatic.
+Good news! Through idle musings on how to improve existing weapons I have come up with a way to make the auto-crossbow **fully automatic**.
 
 
 
