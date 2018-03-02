@@ -10,7 +10,8 @@ This quivered bow behaves like a regular bow, except it can hold 4 stacks worth 
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.02.181.png)
 8 arrows, tied together with a bit of string.
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.02.571.png)
 
+![](https://wildwestscifi.net/wp-content/uploads/2013/09/2013-09-20_04.02.571.png)
 Do it 4 times to fully load the quiver. 256 arrows = 4 stacks.
+
 Advancements in technology have led to the ability to reload the quiver either with up to 8 arrow bundles at a time.
