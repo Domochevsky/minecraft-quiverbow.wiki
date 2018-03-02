@@ -1,5 +1,4 @@
-
-https://wildwestscifi.net/wp-content/uploads/2013/09/OSP1.png
+![]( https://wildwestscifi.net/wp-content/uploads/2013/09/OSP1.png)
 
 _Build without a piston._
 
