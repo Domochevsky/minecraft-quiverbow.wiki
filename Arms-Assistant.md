@@ -17,7 +17,7 @@ I can’t quite tell. They can be focused, however.
 
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/Steve.png)
 
-In order to keep their aggression in check I have implemented a **limiter** into the wither skull. It can be given a **writable book**.
+In order to keep their aggression in check I have implemented a **limiter** into the wither skeleton skull. It can be given a **writable book**.
 Anyone written into that book will **not be targeted**.
 Given complaints from the local testificates about their lifestock “disappearing” shortly after testing these guys I also added some more generic limiters.
 Things like writing “sheep”, “villager” or “cow” into the book. You get the idea.
