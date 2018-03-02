@@ -10,7 +10,7 @@ However, that by itself is not immediately of use. You can’t really hurt anyon
 ![](https://wildwestscifi.net/wp-content/uploads/2013/09/Recipe_EnderQuartzClip.png)
 
 It took a bit of testing, but I think I’ve now found a material that actually answers the damage question.
-The ender pearls can be **encased in quartz**, which **shatter on arrival inside the target**, dealing tremendous damage and bypassing regular armor.
+The ender pearls can be **encased in quartz**, which **shatters on arrival inside the target**, dealing tremendous damage and bypassing regular armor.
 This also has the interesting side effect of **not leaving any obvious traces** of who shot the target.
 
 This stuff is both fascinating and terrifying at the same time.
