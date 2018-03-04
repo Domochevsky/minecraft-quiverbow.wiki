@@ -5,7 +5,7 @@ I do feel that they start to resent me, in a way.
 So as a result I’ve been spend more time in the lab, figuring out ways to decrease the danger for them.
 Here’s one such way: 
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/ArmsAssistant_Recipe.png)
+![](https://raw.githubusercontent.com/Domochevsky/minecraft-quiverbow/wiki-images/ArmsAssistant_Recipe.png)
 
 This is the **Arms Assistant**.
 Originally it was supposed to accompany my living assistants on their travels, but research on mobility is still incomplete.
@@ -36,12 +36,12 @@ I think the mood in the lab has increased significantly since their introduction
 
 Update: Rapid progress on the Arms Assistant’s design has been made.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_ArmorU.png)
+![](https://raw.githubusercontent.com/Domochevsky/minecraft-quiverbow/wiki-images/AA_ArmorU.png)
 
 First up: The armor upgrade has been enhanced and is now applied to the packed up AA, instead of in the field.
 This was more of a preparation design than a real necessity, admittedly.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_MobilityU.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AA_MobilityU.png)
 
 Next: The leg design has been completed. The existing AA can be upgraded to make use of it and become mobile.
 It seems to be a bit “twitchy”, but is reasonably reliable for now.
@@ -49,12 +49,12 @@ The handler can write “FOLLOW” or “STAY” into a written book and hand th
 Especially the latter should be good for compensating recoil.
 Without any specific instructions it just seems to wander around at random without any particular goal.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_StorageU.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AA_StorageU.png)
 
 Thirdly, I added a storage upgrade to their design, letting them carry **twice** the amount of items.
 The high ammunition consumption of the next upgrade has kinda made this necessary.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_WeaponU.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AA_WeaponU.png)
 
 The fourth upgrade: In trying to figure how to enhance this thing I had the idea of adding a **second weapon rail** to it.
 The results are… impressive. Twice as impressive, in fact. And twice as hungry.
