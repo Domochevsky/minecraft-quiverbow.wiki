@@ -1,6 +1,6 @@
 Y’know? That is not enough arrows. **We need more arrows!** Cue the Arrow Mortar: 
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/ArrowMortar.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/ArrowMortar.png)
 
 
 *Three pistons are required to provide enough power.*
