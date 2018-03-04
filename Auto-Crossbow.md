@@ -1,7 +1,7 @@
 Following the line of crossbow technology further down, I was wondering: How can we load more arrows into this?
 The result of this thought is a half automated crossbow that can hold an arrow bundle. 
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AutoCrossbow1.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AutoCrossbow.png)
 
 _We’re using the second rail of the Double Crossbow for an arrow feeder instead._
 
