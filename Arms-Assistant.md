@@ -1,5 +1,5 @@
-So. I have been thinking. The loss of research assistants is inacceptable.
-I need to send them out to aquire more materials, but at the same time I can’t just callously throw their lifes away.
+So. I have been thinking. The loss of research assistants is unacceptable.
+I need to send them out to acquire more materials, but at the same time I can’t just callously throw their lives away.
 I do feel that they start to resent me, in a way.
 
 So as a result I’ve been spend more time in the lab, figuring out ways to decrease the danger for them.
@@ -15,7 +15,7 @@ A **wither skeleton skull** lies at the center of this contraption. Its aggressi
 The ender eyes enhance the targeting mechanism. They always seem to be searching for… something.
 I can’t quite tell. They can be focused, however.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/Steve.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/misc%20images/Steve.png)
 
 In order to keep their aggression in check I have implemented a **limiter** into the wither skeleton skull. It can be given a **writable book**.
 Anyone written into that book will **not be targeted**.
@@ -36,7 +36,7 @@ I think the mood in the lab has increased significantly since their introduction
 
 Update: Rapid progress on the Arms Assistant’s design has been made.
 
-![](https://raw.githubusercontent.com/Domochevsky/minecraft-quiverbow/wiki-images/AA_ArmorU.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/AA_ArmorU.png)
 
 First up: The armor upgrade has been enhanced and is now applied to the packed up AA, instead of in the field.
 This was more of a preparation design than a real necessity, admittedly.
@@ -70,7 +70,7 @@ Improve.
 
 Update: _Will_ improve.
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_RidingU.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/recipes/AA_RidingU.png)
 
 The fifth upgrade: The testificates have asked for a way to more… directly control the Arms Assistant. Something that doesn’t put them directly in front of their rails.
 Fine, I suppose. It goes against the AA’s purpose to be steered, but fair enough.
@@ -84,7 +84,7 @@ Oh yes, one more thing: It can now be instructed to “STAGGER FIRE”, causing 
 
 UPDATE: Progress is coming along nicely. Here are the most recent developments made:
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_Plating_Recipe.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/recipes/AA_Plating_Recipe.png)
 
 _Shapeless_
 
@@ -96,7 +96,7 @@ I may have to think about making a bigger model…
 
 Before that, though, I added something smaller but probably even more necessary:
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_Com_Recipe.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/recipes/AA_Com_Recipe.png)
 
 _Shapeless_
 
@@ -107,7 +107,7 @@ With the command “TELL AMMO” (applied in the usual way) it will inform the h
 
 There is also another appliance to this upgrade:
 
-![](https://wildwestscifi.net/wp-content/uploads/2013/09/AA_Targeter_Recipe.png)
+![](https://github.com/Domochevsky/minecraft-quiverbow/blob/wiki-images/recipes/AA_Targeter_Recipe.png)
 
 This is the Targeting Helper.
 When wielding this, all Arms Assistants with the communications upgrade that are instructed to  follow “REMOTE FIRE” will aim where you aim and fire when you do.
