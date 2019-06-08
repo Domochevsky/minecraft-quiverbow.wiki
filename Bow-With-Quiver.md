@@ -25,4 +25,4 @@ _Do it 4 times to fully load the quiver. 256 arrows = 4 stacks._
 
 
 
-Advancements in technology have led to the ability to reload the quiver either with up to 8 arrow bundles at a time.
+Advancements in technology have led to the ability to reload the quiver with up to 8 arrow bundles at a time.
